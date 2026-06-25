@@ -1,0 +1,124 @@
+.admin-page {
+  padding: var(--space-8) 0 var(--space-24);
+}
+
+.admin-page h1 {
+  font-size: var(--text-2xl);
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-8);
+}
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+.admin-form {
+  padding: var(--space-6);
+}
+
+.admin-form h3 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-4);
+}
+
+.admin-form textarea {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  padding: 0.65rem 0.8rem;
+  border: 1.5px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: var(--color-cream);
+  resize: vertical;
+}
+
+.admin-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.admin-form-actions {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.admin-divider {
+  border: none;
+  border-top: 1px solid var(--color-line);
+  margin: var(--space-6) 0;
+}
+
+.admin-category-form {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.admin-category-form input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid var(--color-line);
+  border-radius: var(--radius-sm);
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-cream);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+}
+
+.admin-table th {
+  text-align: left;
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.admin-table td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-line);
+  font-size: var(--text-sm);
+}
+
+.admin-table tr:last-child td {
+  border-bottom: none;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.admin-table-actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.admin-table-actions button {
+  background: none;
+  border: none;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-forest);
+}
+
+.admin-delete {
+  color: var(--color-danger) !important;
+}
+
+@media (max-width: 900px) {
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+}

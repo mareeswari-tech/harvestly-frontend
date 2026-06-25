@@ -1,0 +1,41 @@
+.auth-page {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12) var(--space-4);
+  background: var(--color-paper);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  padding: var(--space-8);
+}
+
+.auth-card h1 {
+  font-size: var(--text-2xl);
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.auth-error {
+  background: #F3DCD8;
+  color: var(--color-danger);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-4);
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: var(--space-6);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.auth-switch a {
+  color: var(--color-forest);
+  font-weight: 600;
+}
